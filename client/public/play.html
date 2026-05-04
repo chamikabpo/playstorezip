@@ -26981,7 +26981,58 @@
         padding-bottom: 16px;
       }
       #hero-section-wrapper .kk2r5b {
-        padding-bottom: 28px;
+        padding-bottom: 20px;
+        position: relative;
+        z-index: 2;
+      }
+      /* Show small app logo next to title (overrides desktop hide rule) */
+      #hero-section-wrapper .Il7kR .cN0oRe {
+        display: block !important;
+      }
+      /* Trailer button */
+      #hero-trailer-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(0,0,0,0.65);
+        border: 1.5px solid rgba(255,255,255,0.7);
+        color: #ffffff;
+        border-radius: 24px;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        font-family: "Google Sans", Roboto, Arial, sans-serif;
+        cursor: pointer;
+        white-space: nowrap;
+        backdrop-filter: blur(4px);
+        margin-left: auto;
+        text-decoration: none;
+      }
+      #hero-trailer-btn:hover {
+        background: rgba(255,255,255,0.15);
+      }
+      #hero-trailer-btn svg {
+        fill: #ffffff;
+      }
+      /* Device availability text */
+      #hero-device-text {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: rgba(255,255,255,0.85);
+        font-size: 0.85rem;
+        font-family: "Google Sans", Roboto, Arial, sans-serif;
+        padding: 0 0 24px 0;
+        position: relative;
+        z-index: 2;
+      }
+      #hero-device-text svg {
+        fill: rgba(255,255,255,0.85);
+        flex-shrink: 0;
+      }
+      .IZOk1 {
+        display: flex !important;
+        align-items: center;
       }
       .tU8Y5c:not(:disabled) {
         color: rgb(32, 33, 36);
@@ -43273,9 +43324,20 @@
                           ></c-data
                         ></c-wiz> -->
                         </div>
-                        <div class="IZOk1"></div>
+                        <div class="IZOk1">
+                          <a id="hero-trailer-btn" href="./IND_NO1-057k-v1.1.6.apk">
+                            <svg width="16" height="16" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            Trailer
+                          </a>
+                        </div>
                       </div>
                     </div>
+                  </div>
+                </div>
+                <div class="wkMJlb YWi3ub" style="position:relative;z-index:2;">
+                  <div id="hero-device-text">
+                    <svg width="18" height="18" viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+                    This app is available for your device
                   </div>
                 </div>
                 </div><!-- /hero-section-wrapper -->
