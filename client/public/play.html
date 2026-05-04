@@ -26894,6 +26894,40 @@
         color: rgb(32, 33, 36);
         fill: rgb(32, 33, 36);
         stop-color: rgb(32, 33, 36);
+        position: relative;
+        overflow: hidden;
+      }
+      #hero-video-wrapper {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        z-index: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      #hero-yt-player {
+        position: absolute;
+        top: 50%; left: 50%;
+        transform: translate(-50%, -50%);
+        min-width: 177.78vh;
+        min-height: 56.25vw;
+        width: 100vw;
+        height: 56.25vw;
+      }
+      #hero-yt-player iframe {
+        width: 100% !important;
+        height: 100% !important;
+      }
+      #hero-video-overlay {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(255, 255, 255, 0.6);
+        z-index: 1;
+      }
+      .tU8Y5c > *:not(#hero-video-wrapper) {
+        position: relative;
+        z-index: 2;
       }
       .tU8Y5c:not(:disabled) {
         color: rgb(32, 33, 36);
@@ -42828,6 +42862,10 @@
           <div jsname="qJTHM" class="kFwPee">
             <div jscontroller="fl2Zj" jsaction="rcuQ6b:eyofDf;sG2nqb:ffFfWd">
               <div class="tU8Y5c">
+                <div id="hero-video-wrapper">
+                  <div id="hero-yt-player"></div>
+                  <div id="hero-video-overlay"></div>
+                </div>
                 <div>
                   <div class="dzkqwc">
                     <div class="wkMJlb YWi3ub">
@@ -50316,5 +50354,18 @@
       window.stopScanForCss && window.stopScanForCss();
       ccTick("bl");
     </script>
+
+<script>
+  (function() {
+    var el = document.getElementById('hero-yt-player');
+    if (!el) return;
+    var iframe = document.createElement('iframe');
+    iframe.src = 'https://www.youtube.com/embed/Bbp1-p2FoXU?autoplay=1&mute=1&loop=1&playlist=Bbp1-p2FoXU&controls=0&showinfo=0&rel=0&disablekb=1&iv_load_policy=3&modestbranding=1&fs=0&playsinline=1&enablejsapi=0';
+    iframe.setAttribute('frameborder', '0');
+    iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture');
+    iframe.style.cssText = 'width:100%;height:100%;border:0;';
+    el.appendChild(iframe);
+  })();
+</script>
   </body>
 </html>
