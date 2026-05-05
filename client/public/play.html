@@ -29918,7 +29918,7 @@
       }
       @media screen and (min-width: 600px) {
         .dsktpslider {
-          display: none;
+          display: block; /* overridden: always show screenshot slider */
         }
         .UbmABe {
           margin-bottom: 16px;
@@ -43341,98 +43341,6 @@
                   </div>
                 </div>
                 </div><!-- /hero-section-wrapper -->
-                <!-- === Custom Screenshot Slider === -->
-                <div id="custom-screenshot-section" style="padding: 24px 0 8px 0; position:relative; overflow:hidden;">
-                  <div class="wkMJlb YWi3ub" style="position:relative;">
-                    <!-- Left nav arrow -->
-                    <button id="css-prev" aria-label="Scroll left" style="position:absolute;left:-20px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
-                    </button>
-                    <!-- Scrollable track -->
-                    <div id="css-track" style="display:flex;gap:12px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:4px;">
-                      <!-- VIDEO CARD (first) -->
-                      <div style="flex-shrink:0;position:relative;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);background:#000;cursor:pointer;">
-                        <video src="/hero-bg.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
-                        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;">
-                          <div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
-                          </div>
-                        </div>
-                      </div>
-                      <!-- SCREENSHOT CARDS -->
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/crckbet.webp" alt="Cricket Betting" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/mahjong.webp" alt="Mahjong Ways" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/aviator.webp" alt="Aviator" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/rumm.webp" alt="Rummy" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/ganesh.webp" alt="Ganesh" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/black.webp" alt="Blackjack" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/chicky.webp" alt="Chicky" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/fishing.webp" alt="Fishing" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/bacca.webp" alt="Baccarat" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/money.webp" alt="Money" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/dragon.webp" alt="Dragon" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/crazy.webp" alt="Crazy" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/bull.webp" alt="Bull" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/jack.webp" alt="Jackpot" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                    </div>
-                    <!-- Right nav arrow -->
-                    <button id="css-next" aria-label="Scroll right" style="position:absolute;right:-20px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:opacity .2s;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-                    </button>
-                  </div>
-                </div>
-                <style>
-                  #css-track::-webkit-scrollbar { display:none; }
-                  #custom-screenshot-section:hover #css-prev,
-                  #custom-screenshot-section:hover #css-next { opacity:1; }
-                  #css-prev:hover, #css-next:hover { background:#f8f9fa !important; }
-                </style>
-                <script>
-                  (function(){
-                    var track = document.getElementById('css-track');
-                    var prev  = document.getElementById('css-prev');
-                    var next  = document.getElementById('css-next');
-                    if(!track||!prev||!next) return;
-                    var scrollAmt = 196; // card width + gap
-                    next.addEventListener('click',function(){ track.scrollBy({left:scrollAmt,behavior:'smooth'}); });
-                    prev.addEventListener('click',function(){ track.scrollBy({left:-scrollAmt,behavior:'smooth'}); });
-                    function updateArrows(){
-                      prev.style.opacity = track.scrollLeft > 0 ? '1' : '0';
-                      next.style.opacity = track.scrollLeft < track.scrollWidth - track.clientWidth - 4 ? '1' : '0';
-                    }
-                    track.addEventListener('scroll', updateArrows);
-                    updateArrows();
-                  })();
-                </script>
-                <!-- === End Custom Screenshot Slider === -->
                 <div class="wkMJlb YWi3ub">
                   <div class="nRgZne">
                     <div class="qZmL0">
@@ -43446,26 +43354,105 @@
                           jsmodel="hc6Ubd"
                           c-wiz
                         >
-                          <div
-                            class="UbmABe dsktpslider"
-                            jscontroller="pCKBF"
-                            jsname="oFlqwb"
-                          >
-                            <div
-                              class="bewvKb KUSTKe"
-                              jscontroller="vrGZEc"
-                              jsaction="rcuQ6b:npT2md;d9N7hc:RGEGje;McwVAe:TFCKab"
-                              jsname="haAclf"
-                              jsshadow
-                            >
-                              <div
-                                class="aoJE7e qwPPwf"
-                                jsname="K9a4Re"
-                                role="list"
-                                jsslot
-                              ></div>
+                          <div class="UbmABe" id="gp-custom-slider-wrap" style="display:block;overflow:hidden;">
+                            <div class="bewvKb KUSTKe" style="position:relative;">
+                              <div class="aoJE7e qwPPwf" id="gp-custom-track" role="list" style="display:flex;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;gap:0;padding-bottom:2px;">
+                                <!-- VIDEO CARD (width auto-corrected by JS) -->
+                                <div class="Utde2e gp-ss-card" id="gp-video-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                                  <div class="B5GQxf" id="gp-video-card-inner" style="width:580px;overflow:hidden;position:relative;background:#000;">
+                                    <video src="/hero-bg.mp4" autoplay muted loop playsinline id="gp-slider-video" style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+                                    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;">
+                                      <div style="width:56px;height:56px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                                        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/crckbet.webp" alt="Cricket Betting" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/mahjong.webp" alt="Mahjong Ways" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/aviator.webp" alt="Aviator" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/rumm.webp" alt="Rummy" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/ganesh.webp" alt="Ganesha" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/black.webp" alt="Blackjack" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/chicky.webp" alt="Chicky Run" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/fishing.webp" alt="Fishing" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/bacca.webp" alt="Baccarat" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/money.webp" alt="Money" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/dragon.webp" alt="Dragon" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/crazy.webp" alt="Crazy 777" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/jack.webp" alt="Jackpot" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                    <div class="Utde2e gp-ss-card" role="listitem" style="flex-shrink:0;cursor:pointer;">
+                      <div class="B5GQxf" style="width:183px;overflow:hidden;">
+                        <img class="C4JtQb" src="/bull.webp" alt="Bull" style="width:183px;height:326px;object-fit:cover;border-radius:8px;display:block;" loading="lazy">
+                      </div>
+                    </div>
+                              </div>
+                              <!-- Prev/Next arrows -->
+                              <button id="gp-ss-prev" aria-label="Scroll left" style="position:absolute;left:-4px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;pointer-events:none;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                              </button>
+                              <button id="gp-ss-next" aria-label="Scroll right" style="position:absolute;right:-4px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:opacity .2s;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                              </button>
                             </div>
                           </div>
+                          <style>
+                            #gp-custom-track::-webkit-scrollbar { display:none; }
+                            #gp-custom-slider-wrap:hover #gp-ss-prev,
+                            #gp-custom-slider-wrap:hover #gp-ss-next { opacity:1!important; pointer-events:auto!important; }
+                          </style>
 
                           <c-data
                             id="i11"
@@ -50566,106 +50553,202 @@
     </script>
 
 <script>
-  (function() {
-    // === Hero background video ===
-    var el = document.getElementById('hero-yt-player');
-    if (el) {
-      var video = document.createElement('video');
-      video.src = '/hero-bg.mp4';
-      video.autoplay = true;
-      video.muted = true;
-      video.loop = true;
-      video.playsInline = true;
-      video.setAttribute('playsinline', '');
-      video.style.cssText = 'width:100%;height:100%;object-fit:cover;';
-      el.appendChild(video);
-    }
+(function() {
+  // ============================================================
+  // HERO BACKGROUND VIDEO
+  // ============================================================
+  var heroEl = document.getElementById('hero-yt-player');
+  if (heroEl) {
+    var bgVid = document.createElement('video');
+    bgVid.src = '/hero-bg.mp4';
+    bgVid.autoplay = true;
+    bgVid.muted = true;
+    bgVid.loop = true;
+    bgVid.playsInline = true;
+    bgVid.setAttribute('playsinline', '');
+    bgVid.style.cssText = 'width:100%;height:100%;object-fit:cover;';
+    heroEl.appendChild(bgVid);
+  }
 
-    // === Slider video card — inject as first card ===
-    function insertSliderVideoCard(container) {
-      // Avoid inserting twice
-      if (container.querySelector('#slider-video-card')) return;
-
-      var card = document.createElement('div');
-      card.id = 'slider-video-card';
-      card.style.cssText = [
-        'position:relative',
-        'flex-shrink:0',
-        'height:326px',
-        'width:184px',
-        'border-radius:8px',
-        'overflow:hidden',
-        'box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15)',
-        'margin-right:12px',
-        'cursor:pointer',
-        'background:#000'
-      ].join(';');
-
-      var sliderVid = document.createElement('video');
-      sliderVid.src = '/hero-bg.mp4';
-      sliderVid.autoplay = true;
-      sliderVid.muted = true;
-      sliderVid.loop = true;
-      sliderVid.playsInline = true;
-      sliderVid.setAttribute('playsinline', '');
-      sliderVid.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block;';
-
-      // Play icon overlay
-      var playOverlay = document.createElement('div');
-      playOverlay.style.cssText = [
-        'position:absolute',
-        'inset:0',
-        'display:flex',
-        'align-items:center',
-        'justify-content:center',
-        'pointer-events:none'
-      ].join(';');
-      playOverlay.innerHTML = '<div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg width=\'24\' height=\'24\' viewBox=\'0 0 24 24\' fill=\'white\'><path d=\'M8 5v14l11-7z\'/></svg></div>';
-
-      card.appendChild(sliderVid);
-      card.appendChild(playOverlay);
-
-      // Insert before the first child
-      container.insertBefore(card, container.firstChild);
-    }
-
-    // Use MutationObserver to wait for slider cards to render
-    var observer = new MutationObserver(function(mutations) {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container && container.children.length > 0) {
-        insertSliderVideoCard(container);
+  // ============================================================
+  // VIDEO CARD WIDTH: auto-correct from actual video aspect ratio
+  // ============================================================
+  var CARD_H = 326;
+  var sliderVid = document.getElementById('gp-slider-video');
+  var cardInner = document.getElementById('gp-video-card-inner');
+  if (sliderVid && cardInner) {
+    var applyW = function() {
+      if (sliderVid.videoWidth && sliderVid.videoHeight) {
+        cardInner.style.width = Math.round(CARD_H * sliderVid.videoWidth / sliderVid.videoHeight) + 'px';
       }
+    };
+    if (sliderVid.readyState >= 1) applyW();
+    else sliderVid.addEventListener('loadedmetadata', applyW);
+  }
+
+  // ============================================================
+  // SLIDER ARROWS
+  // ============================================================
+  var track = document.getElementById('gp-custom-track');
+  var prev  = document.getElementById('gp-ss-prev');
+  var next  = document.getElementById('gp-ss-next');
+
+  if (track && prev && next) {
+    var scrollAmt = 200;
+
+    next.addEventListener('click', function() {
+      track.scrollBy({ left: scrollAmt, behavior: 'smooth' });
+    });
+    prev.addEventListener('click', function() {
+      track.scrollBy({ left: -scrollAmt, behavior: 'smooth' });
     });
 
-    // Also try immediately and on DOMContentLoaded
-    function tryInsert() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) {
-        if (container.children.length > 0) {
-          insertSliderVideoCard(container);
-        }
-        observer.observe(container, { childList: true, subtree: false });
-      } else {
-        // Observe body until slider container appears
-        observer.observe(document.body, { childList: true, subtree: true });
-      }
+    function updateArrows() {
+      var atStart = track.scrollLeft <= 4;
+      var atEnd   = track.scrollLeft >= track.scrollWidth - track.clientWidth - 4;
+      prev.style.opacity = atStart ? '0' : '1';
+      prev.style.pointerEvents = atStart ? 'none' : 'auto';
+      next.style.opacity = atEnd ? '0' : '1';
+      next.style.pointerEvents = atEnd ? 'none' : 'auto';
     }
+    track.addEventListener('scroll', updateArrows);
+    updateArrows();
+  }
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', tryInsert);
+  // ============================================================
+  // LIGHTBOX
+  // ============================================================
+  var lbItems = [];
+  var lbIndex = 0;
+  var lbOpen  = false;
+
+  function buildLightbox() {
+    if (document.getElementById('gp-lightbox')) return;
+    var lb = document.createElement('div');
+    lb.id = 'gp-lightbox';
+    lb.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,0.93);display:none;flex-direction:column;align-items:center;justify-content:center;';
+
+    var cls = document.createElement('button');
+    cls.innerHTML = '&times;';
+    cls.style.cssText = 'position:absolute;top:12px;right:20px;background:none;border:none;color:#fff;font-size:40px;line-height:1;cursor:pointer;z-index:2;opacity:.75;font-family:sans-serif;';
+    cls.onclick = closeLightbox;
+
+    var mw = document.createElement('div');
+    mw.id = 'gp-lb-media';
+    mw.style.cssText = 'display:flex;align-items:center;justify-content:center;max-width:92vw;max-height:88vh;';
+
+    var bs = 'position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.13);border:none;color:#fff;font-size:22px;width:52px;height:52px;border-radius:50%;cursor:pointer;z-index:2;display:flex;align-items:center;justify-content:center;';
+    var prv = document.createElement('button');
+    prv.id = 'gp-lb-prev'; prv.innerHTML = '&#10094;';
+    prv.style.cssText = bs + 'left:12px;';
+    prv.onclick = function() { navLightbox(-1); };
+
+    var nxt = document.createElement('button');
+    nxt.id = 'gp-lb-next'; nxt.innerHTML = '&#10095;';
+    nxt.style.cssText = bs + 'right:12px;';
+    nxt.onclick = function() { navLightbox(1); };
+
+    var ctr = document.createElement('div');
+    ctr.id = 'gp-lb-counter';
+    ctr.style.cssText = 'position:absolute;bottom:14px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.6);font-size:13px;font-family:Google Sans,Roboto,Arial,sans-serif;white-space:nowrap;';
+
+    lb.appendChild(cls); lb.appendChild(prv); lb.appendChild(mw); lb.appendChild(nxt); lb.appendChild(ctr);
+    document.body.appendChild(lb);
+
+    lb.addEventListener('click', function(e) { if (e.target === lb) closeLightbox(); });
+    document.addEventListener('keydown', function(e) {
+      if (!lbOpen) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft')  navLightbox(-1);
+      if (e.key === 'ArrowRight') navLightbox(1);
+    });
+  }
+
+  function openLightbox(idx) {
+    buildLightbox();
+    lbOpen  = true;
+    lbIndex = ((idx % lbItems.length) + lbItems.length) % lbItems.length;
+    document.getElementById('gp-lightbox').style.display = 'flex';
+    renderLbItem();
+  }
+  window.gpOpenLightbox = openLightbox;
+
+  function closeLightbox() {
+    lbOpen = false;
+    var lb = document.getElementById('gp-lightbox');
+    if (!lb) return;
+    lb.style.display = 'none';
+    var v = lb.querySelector('video');
+    if (v) { v.pause(); v.src = ''; }
+  }
+
+  function navLightbox(dir) {
+    var lb = document.getElementById('gp-lightbox');
+    if (lb) { var v = lb.querySelector('video'); if (v) { v.pause(); v.src = ''; } }
+    lbIndex = ((lbIndex + dir) % lbItems.length + lbItems.length) % lbItems.length;
+    renderLbItem();
+  }
+
+  function renderLbItem() {
+    var mw  = document.getElementById('gp-lb-media');
+    var ctr = document.getElementById('gp-lb-counter');
+    if (!mw) return;
+    mw.innerHTML = '';
+    var item = lbItems[lbIndex];
+    if (!item) return;
+
+    if (item.type === 'video') {
+      var vid = document.createElement('video');
+      vid.src = item.src; vid.controls = true; vid.autoplay = true;
+      // NOT muted — user wants audio in lightbox
+      vid.style.cssText = 'max-width:92vw;max-height:88vh;border-radius:10px;outline:none;box-shadow:0 6px 40px rgba(0,0,0,.7);';
+      mw.appendChild(vid);
     } else {
-      tryInsert();
+      var img = document.createElement('img');
+      img.src = item.src; img.alt = item.alt || '';
+      img.style.cssText = 'max-width:92vw;max-height:88vh;border-radius:10px;object-fit:contain;box-shadow:0 6px 40px rgba(0,0,0,.7);display:block;';
+      mw.appendChild(img);
     }
-    // Also try after a short delay as fallback
-    setTimeout(function() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) insertSliderVideoCard(container);
-    }, 1500);
-    setTimeout(function() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) insertSliderVideoCard(container);
-    }, 3000);
-  })();
+    if (ctr) ctr.textContent = (lbIndex + 1) + ' / ' + lbItems.length;
+  }
+
+  // ============================================================
+  // ATTACH LIGHTBOX TO ALL SLIDER CARDS
+  // ============================================================
+  function attachLightbox() {
+    var t = document.getElementById('gp-custom-track');
+    if (!t) return;
+
+    // Build items list: video first, then images
+    lbItems = [{ type: 'video', src: '/hero-bg.mp4', alt: 'Trailer' }];
+    t.querySelectorAll('img').forEach(function(img) {
+      lbItems.push({
+        type: 'image',
+        src:  img.src || img.getAttribute('src') || '',
+        alt:  img.alt || ''
+      });
+    });
+
+    // Attach click handlers to each card
+    var cards = Array.from(t.querySelectorAll('.gp-ss-card'));
+    cards.forEach(function(card, i) {
+      // i=0 is video card, i=1..N are image cards
+      // lbItems[0]=video, lbItems[1..N]=images → index matches perfectly
+      card.addEventListener('click', function(e) {
+        e.stopPropagation();
+        openLightbox(i);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', attachLightbox);
+  } else {
+    attachLightbox();
+  }
+
+})();
+
 </script>
   </body>
 </html>
