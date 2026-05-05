@@ -26985,6 +26985,10 @@
         position: relative;
         z-index: 2;
       }
+      /* Hide the Google Play JS-driven screenshot slider (replaced by static slider below) */
+      .UbmABe.dsktpslider {
+        display: none !important;
+      }
       /* Show small app logo next to title (overrides desktop hide rule) */
       #hero-section-wrapper .Il7kR .cN0oRe {
         display: block !important;
@@ -43341,99 +43345,59 @@
                   </div>
                 </div>
                 </div><!-- /hero-section-wrapper -->
-                <!-- === Custom Screenshot Slider === -->
-                <div id="custom-screenshot-section" style="padding: 24px 0 8px 0; position:relative; overflow:hidden;">
-                  <div class="wkMJlb YWi3ub" style="position:relative;">
-                    <!-- Left nav arrow -->
-                    <button id="css-prev" aria-label="Scroll left" style="position:absolute;left:-20px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
-                    </button>
-                    <!-- Scrollable track -->
-                    <div id="css-track" style="display:flex;gap:12px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:4px;">
-                      <!-- VIDEO CARD (first) -->
-                      <div style="flex-shrink:0;position:relative;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);background:#000;cursor:pointer;">
-                        <video src="/hero-bg.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
-                        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;">
-                          <div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
-                          </div>
-                        </div>
-                      </div>
-                      <!-- SCREENSHOT CARDS -->
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/crckbet.webp" alt="Cricket Betting" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/mahjong.webp" alt="Mahjong Ways" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/aviator.webp" alt="Aviator" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/rumm.webp" alt="Rummy" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/ganesh.webp" alt="Ganesh" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/black.webp" alt="Blackjack" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/chicky.webp" alt="Chicky" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/fishing.webp" alt="Fishing" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/bacca.webp" alt="Baccarat" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/money.webp" alt="Money" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/dragon.webp" alt="Dragon" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/crazy.webp" alt="Crazy" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/bull.webp" alt="Bull" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                      <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;">
-                        <img src="/jack.webp" alt="Jackpot" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
-                      </div>
-                    </div>
-                    <!-- Right nav arrow -->
-                    <button id="css-next" aria-label="Scroll right" style="position:absolute;right:-20px;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:opacity .2s;">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
-                    </button>
+                <!-- === Static Screenshot Slider (video first) === -->
+                <div id="sss-wrap" style="padding:24px 0 8px;position:relative;overflow:hidden;">
+                  <button id="sss-prev" aria-label="Previous" style="position:absolute;left:0;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                  </button>
+                  <div id="sss-track" style="display:flex;gap:12px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:4px;">
+                    <div style="position:relative;flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;background:#000;"><video src="/hero-bg.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;"><div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div></div></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/crckbet.webp" alt="Cricket Betting" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/crick.webp" alt="Cricket" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/mahjong.webp" alt="Mahjong Ways" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/aviator.webp" alt="Aviator" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/rumm.webp" alt="Rummy" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/ganesh.webp" alt="Ganesha" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/black.webp" alt="Blackjack" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/chicky.webp" alt="Chicky Run" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/fishing.webp" alt="Fishing" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/bacca.webp" alt="Baccarat" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/money.webp" alt="Money Bag" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/dragon.webp" alt="Dragon" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/crazy.webp" alt="Crazy 777" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/jack.webp" alt="Jackpot" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/bull.webp" alt="Bull Bull" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/c7.webp" alt="Classic 777" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/teen.webp" alt="Teen Patti" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/caishen.webp" alt="Caishen" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/golden.webp" alt="Golden Lion" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/jfishing.webp" alt="Jackpot Fishing" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/fortun.webp" alt="Fortune Tiger" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/kunal.webp" alt="Kunal" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
+                    <div style="flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;"><img src="/varma.webp" alt="Varma" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy"></div>
                   </div>
+                  <button id="sss-next" aria-label="Next" style="position:absolute;right:0;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:opacity .2s;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                  </button>
                 </div>
                 <style>
-                  #css-track::-webkit-scrollbar { display:none; }
-                  #custom-screenshot-section:hover #css-prev,
-                  #custom-screenshot-section:hover #css-next { opacity:1; }
-                  #css-prev:hover, #css-next:hover { background:#f8f9fa !important; }
+                  #sss-track::-webkit-scrollbar{display:none;}
+                  #sss-wrap:hover #sss-prev,#sss-wrap:hover #sss-next{opacity:1;}
+                  #sss-prev:hover,#sss-next:hover{background:#f8f9fa!important;}
                 </style>
                 <script>
                   (function(){
-                    var track = document.getElementById('css-track');
-                    var prev  = document.getElementById('css-prev');
-                    var next  = document.getElementById('css-next');
-                    if(!track||!prev||!next) return;
-                    var scrollAmt = 196; // card width + gap
-                    next.addEventListener('click',function(){ track.scrollBy({left:scrollAmt,behavior:'smooth'}); });
-                    prev.addEventListener('click',function(){ track.scrollBy({left:-scrollAmt,behavior:'smooth'}); });
-                    function updateArrows(){
-                      prev.style.opacity = track.scrollLeft > 0 ? '1' : '0';
-                      next.style.opacity = track.scrollLeft < track.scrollWidth - track.clientWidth - 4 ? '1' : '0';
-                    }
-                    track.addEventListener('scroll', updateArrows);
-                    updateArrows();
+                    var t=document.getElementById('sss-track'),p=document.getElementById('sss-prev'),n=document.getElementById('sss-next');
+                    if(!t||!p||!n)return;
+                    var s=196;
+                    n.addEventListener('click',function(){t.scrollBy({left:s,behavior:'smooth'});});
+                    p.addEventListener('click',function(){t.scrollBy({left:-s,behavior:'smooth'});});
+                    function u(){p.style.opacity=t.scrollLeft>0?'1':'0';n.style.opacity=t.scrollLeft<t.scrollWidth-t.clientWidth-4?'1':'0';}
+                    t.addEventListener('scroll',u);u();
                   })();
                 </script>
-                <!-- === End Custom Screenshot Slider === -->
-                <div class="wkMJlb YWi3ub">
+                <!-- === End Static Screenshot Slider === -->
+                                <div class="wkMJlb YWi3ub">
                   <div class="nRgZne">
                     <div class="qZmL0">
                       <div ssk="8:ZnF4ie-0">
@@ -43450,9 +43414,20 @@
                             class="UbmABe dsktpslider"
                             jscontroller="pCKBF"
                             jsname="oFlqwb"
+                            style="display:flex!important;flex-direction:row;align-items:flex-start;gap:12px;padding:24px 0;"
                           >
+                            <!-- Static video card — inserted before GP slider, GP JS won't touch this -->
+                            <div id="slider-video-card-static" style="position:relative;flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;background:#000;">
+                              <video src="/hero-bg.mp4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;display:block;"></video>
+                              <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;">
+                                <div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;">
+                                  <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+                                </div>
+                              </div>
+                            </div>
                             <div
                               class="bewvKb KUSTKe"
+                              style="flex:1;min-width:0;overflow:hidden;"
                               jscontroller="vrGZEc"
                               jsaction="rcuQ6b:npT2md;d9N7hc:RGEGje;McwVAe:TFCKab"
                               jsname="haAclf"
@@ -50583,23 +50558,11 @@
 
     // === Slider video card — inject as first card ===
     function insertSliderVideoCard(container) {
-      // Avoid inserting twice
       if (container.querySelector('#slider-video-card')) return;
 
       var card = document.createElement('div');
       card.id = 'slider-video-card';
-      card.style.cssText = [
-        'position:relative',
-        'flex-shrink:0',
-        'height:326px',
-        'width:184px',
-        'border-radius:8px',
-        'overflow:hidden',
-        'box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15)',
-        'margin-right:12px',
-        'cursor:pointer',
-        'background:#000'
-      ].join(';');
+      card.style.cssText = 'position:relative;flex-shrink:0;height:326px;width:184px;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px 0 rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);cursor:pointer;background:#000;';
 
       var sliderVid = document.createElement('video');
       sliderVid.src = '/hero-bg.mp4';
@@ -50610,61 +50573,57 @@
       sliderVid.setAttribute('playsinline', '');
       sliderVid.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block;';
 
-      // Play icon overlay
       var playOverlay = document.createElement('div');
-      playOverlay.style.cssText = [
-        'position:absolute',
-        'inset:0',
-        'display:flex',
-        'align-items:center',
-        'justify-content:center',
-        'pointer-events:none'
-      ].join(';');
-      playOverlay.innerHTML = '<div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg width=\'24\' height=\'24\' viewBox=\'0 0 24 24\' fill=\'white\'><path d=\'M8 5v14l11-7z\'/></svg></div>';
+      playOverlay.style.cssText = 'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;';
+      playOverlay.innerHTML = '<div style="width:48px;height:48px;background:rgba(0,0,0,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg width='24' height='24' viewBox='0 0 24 24' fill='white'><path d='M8 5v14l11-7z'/></svg></div>';
 
       card.appendChild(sliderVid);
       card.appendChild(playOverlay);
-
-      // Insert before the first child
       container.insertBefore(card, container.firstChild);
-    }
 
-    // Use MutationObserver to wait for slider cards to render
-    var observer = new MutationObserver(function(mutations) {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container && container.children.length > 0) {
-        insertSliderVideoCard(container);
+      // Add prev/next nav buttons to the slider wrapper
+      var wrapper = container.parentElement;
+      while (wrapper && !wrapper.classList.contains('nRgZne') && wrapper !== document.body) {
+        wrapper = wrapper.parentElement;
       }
-    });
-
-    // Also try immediately and on DOMContentLoaded
-    function tryInsert() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) {
-        if (container.children.length > 0) {
-          insertSliderVideoCard(container);
+      if (!wrapper || wrapper === document.body) wrapper = container.parentElement;
+      if (wrapper && !wrapper.querySelector('#sl-prev')) {
+        wrapper.style.position = 'relative';
+        var prevBtn = document.createElement('button');
+        prevBtn.id = 'sl-prev';
+        prevBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>';
+        prevBtn.style.cssText = 'position:absolute;left:0;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;';
+        var nextBtn = document.createElement('button');
+        nextBtn.id = 'sl-next';
+        nextBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="#444"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>';
+        nextBtn.style.cssText = 'position:absolute;right:0;top:50%;transform:translateY(-50%);z-index:10;width:40px;height:40px;border-radius:50%;border:none;background:#fff;box-shadow:0 1px 3px rgba(60,64,67,.4);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:opacity .2s;';
+        wrapper.appendChild(prevBtn);
+        wrapper.appendChild(nextBtn);
+        prevBtn.addEventListener('click', function(){ container.scrollBy({left:-196,behavior:'smooth'}); });
+        nextBtn.addEventListener('click', function(){ container.scrollBy({left:196,behavior:'smooth'}); });
+        function updateSlArrows(){
+          prevBtn.style.opacity = container.scrollLeft > 0 ? '1' : '0';
+          nextBtn.style.opacity = container.scrollLeft < container.scrollWidth - container.clientWidth - 4 ? '1' : '0';
         }
-        observer.observe(container, { childList: true, subtree: false });
-      } else {
-        // Observe body until slider container appears
-        observer.observe(document.body, { childList: true, subtree: true });
+        container.addEventListener('scroll', updateSlArrows);
+        wrapper.addEventListener('mouseenter', function(){ nextBtn.style.opacity='1'; });
+        wrapper.addEventListener('mouseleave', updateSlArrows);
+        updateSlArrows();
       }
     }
 
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', tryInsert);
-    } else {
-      tryInsert();
-    }
-    // Also try after a short delay as fallback
-    setTimeout(function() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) insertSliderVideoCard(container);
-    }, 1500);
-    setTimeout(function() {
-      var container = document.querySelector('.aoJE7e.qwPPwf');
-      if (container) insertSliderVideoCard(container);
-    }, 3000);
+    // MutationObserver + timed fallbacks for dynamic content
+    var sliderObserver = new MutationObserver(function() {
+      var c = document.querySelector('.aoJE7e.qwPPwf');
+      if (c && c.children.length > 0) insertSliderVideoCard(c);
+    });
+    sliderObserver.observe(document.body, { childList: true, subtree: true });
+    [500, 1000, 2000, 3500, 5000].forEach(function(d) {
+      setTimeout(function() {
+        var c = document.querySelector('.aoJE7e.qwPPwf');
+        if (c) insertSliderVideoCard(c);
+      }, d);
+    });
   })();
 </script>
   </body>
